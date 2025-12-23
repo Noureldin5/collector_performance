@@ -1,0 +1,42 @@
+{
+  "num_devices": 7000,
+  "cpu_cores": 8,
+  "results": [
+    {
+      "method": "single thread",
+      "time": 35.48091793060303,
+      "throughput": 197.28914606130735,
+      "cpu_avg": 97.09876543209876,
+      "mem_peak": 56.83984375,
+      "latency_avg_ms": 17622.17368391582,
+      "latency_p95_ms": 33692.66319274902
+    },
+    {
+      "method": "Threading ",
+      "time": 35.606547355651855,
+      "throughput": 196.59305717235975,
+      "cpu_avg": 99.4592,
+      "mem_peak": 60.72265625,
+      "latency_avg_ms": 247.86973803383964,
+      "latency_p95_ms": 732.3668003082275
+    },
+    {
+      "method": "Multiprocessing [4 cores]",
+      "time": 28.404048681259155,
+      "throughput": 246.44374041713863,
+      "cpu_avg": 10.05618374558304,
+      "mem_peak": 59.5703125,
+      "latency_avg_ms": 15.728910888944354,
+      "latency_p95_ms": 18.621444702148438
+    },
+    {
+      "method": "Hybrid [4 cores]",
+      "time": 17.892576456069946,
+      "throughput": 391.2237020300837,
+      "cpu_avg": 26.02247191011236,
+      "mem_peak": 57.03515625,
+      "latency_avg_ms": 9003.769842386246,
+      "latency_p95_ms": 16940.83070755005
+    }
+  ]
+}
